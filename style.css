@@ -2,7 +2,6 @@
  * {
   font-family: "Roboto", sans-serif;
   font-optical-sizing: auto;
-  font-weight: <weight>;
   font-style: normal;
   font-variation-settings:
     "wdth" 100;
@@ -24,8 +23,7 @@ body {
     justify-content: space-between;
     align-items: center;
     text-align: center;
-    padding-bottom:500px;
-        
+    padding-bottom: 130px;        
 
 
 }
@@ -212,7 +210,7 @@ figcaption {
 section img{
 
     width: 100%;
-    height: 170px;
+    height: 175px;
     object-fit: cover;
     display: block;
         margin: 0;
@@ -222,9 +220,23 @@ section img{
     font-size: 0.9rem;
 }
 
-#bottom-drawer h2{
-    background: rgb(42, 161, 165);
+#bottom-drawer  section{
+        background-image: none;
+    border: none;
+    box-shadow: none;
+            background: rgb(42, 161, 165);
+            padding: 2px;
 }
+
+#bottom-drawer p,
+#bottom-drawer h3{
+    background: transparent;
+        background:rgb(42, 161, 165);
+
+}
+
+
+
 
 #right-drawer {
     top: 6px;
@@ -239,14 +251,22 @@ section img{
 #right-drawer:hover {
     transform: translatex(360px);
 }
-#right-drawer article{
+#right-drawer  section{
+        background-image: none;
+    border: none;
+    box-shadow: none;
             background: #605C4E;
-            padding: 0px;
+            padding: 1px;
 }
 
 #right-drawer p,
 #right-drawer h3{
+    background: transparent;
         background: #605C4E;
 
 }
 
+
+#right-drawer h3 {
+    margin-bottom: 10px;
+}

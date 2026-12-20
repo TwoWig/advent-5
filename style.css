@@ -24,12 +24,16 @@ body {
     justify-content: space-between;
     align-items: center;
     text-align: center;
-
+    padding-bottom:500px;
         
 
 
 }
 
+footer{
+
+    padding:6px 20px 6px 170px;
+}
 
 aside {
     position: fixed;
@@ -122,6 +126,8 @@ article h2 {
     font-size: 1.1rem;
 }
 
+
+
 ul {
     margin: 0;
     padding-left: 20px;
@@ -189,3 +195,58 @@ figcaption {
 #left-drawer:hover {
     transform: translateX(-165px);
 }
+
+#bottom-drawer {
+    top: -0px;
+    left: 24px;
+    width: 420px;
+    height: 290px;
+    padding-left: 40px;
+    padding-right: 30px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(220px);
+}
+
+section img{
+
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+        margin: 0;
+    padding: 8px;
+    padding-top: 10px;
+    background: rgb(42, 161, 165);
+    font-size: 0.9rem;
+}
+
+#bottom-drawer h2{
+    background: rgb(42, 161, 165);
+}
+
+#right-drawer {
+    top: 6px;
+    left: 70px;
+    width: 420px;
+    height: 250px;
+    padding-left: 40px;
+    padding-right: 30px;
+    padding-bottom: 10px;
+} 
+
+#right-drawer:hover {
+    transform: translatex(360px);
+}
+#right-drawer article{
+            background: #605C4E;
+            padding: 0px;
+}
+
+#right-drawer p,
+#right-drawer h3{
+        background: #605C4E;
+
+}
+
